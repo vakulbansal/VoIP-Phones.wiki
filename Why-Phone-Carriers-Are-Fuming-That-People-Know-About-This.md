@@ -10,7 +10,7 @@ This new technology is known as VoIP, which is quite simply, Voice Over Internet
 
 Instead of using old and unreliable telephone lines, your calls go through lighting-speed internet cables. Now you can get crystal clear audio, voicemail transcriptions, and cheaper international calling with ease.
 
-[Advantages of IP Telephone System](https://yealinkdubai.com/cat/yealink-ip-phones/)
+[Advantages of IP Telephone System](https://www.datavox.ae/ip-pbx-system-dubai/)
 
 **VoIP Systems** - Phone systems use Internet networks to send and receive call data – drastically reducing call costs and providing access to advanced call management and collaboration features.
 
